@@ -1,0 +1,5 @@
+Method,Acc,Loss,AUC,PR_AUC,F1,Sens,Spec
+CLAM Baseline (No Aug),88.0,0.1191,0.4223,0.1354,0.0,0.0,1.0
+CLAM + Gaussian Noise,88.0,0.1191,0.4223,0.1354,0.0,0.0,1.0
+CLAM + Uniform Diffusion (AugDiff-style),88.0,0.2731,0.5312,0.2371,0.0,0.0,1.0
+CLAM + IADA (DiffAug-MIL),88.0,0.2716,0.5294,0.1705,0.0,0.0,1.0
